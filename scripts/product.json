@@ -1,0 +1,142 @@
+[
+  {
+    "name": "NovaPhone Pro 15",
+    "description": "Flagship smartphone with a 6.7-inch OLED display, triple-lens 48MP camera system, and all-day battery life.",
+    "price": 899,
+    "stock": 25,
+    "category": "electronics",
+    "subCategory": "mobile",
+    "brand": "NovaTech",
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&auto=format&fit=crop"
+    ],
+    "variants": ["128GB Obsidian", "256GB Titanium"],
+    "featured": true
+  },
+  {
+    "name": "StudioBeat Wireless ANC Headphones",
+    "description": "Over-ear active noise-canceling headphones with 40-hour battery life, spatial audio, and plush memory foam earcups.",
+    "price": 249,
+    "stock": 40,
+    "category": "electronics",
+    "subCategory": "audio",
+    "brand": "SoundCore",
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop"
+    ],
+    "variants": ["Matte Black", "Silver"],
+    "featured": true
+  },
+  {
+    "name": "AeroBook 14 Ultrabook",
+    "description": "Ultra-slim 14-inch laptop powered by a 12-core processor, 16GB RAM, and 512GB NVMe SSD for effortless productivity.",
+    "price": 1199,
+    "stock": 12,
+    "category": "electronics",
+    "subCategory": "laptops",
+    "brand": "NovaTech",
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&auto=format&fit=crop"
+    ],
+    "variants": ["Space Gray", "Starlight"],
+    "featured": true
+  },
+  {
+    "name": "PulseFit Smartwatch Series 5",
+    "description": "Water-resistant fitness and health tracker with AMOLED always-on display, GPS, and 7-day battery.",
+    "price": 179,
+    "stock": 30,
+    "category": "electronics",
+    "subCategory": "wearables",
+    "brand": "PulseFit",
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&auto=format&fit=crop"
+    ],
+    "variants": ["41mm Midnight", "45mm Midnight"],
+    "featured": false
+  },
+  {
+    "name": "Urban Classic Denim Jacket",
+    "description": "Tailored 100% organic cotton denim jacket with brushed metal hardware and reinforced stitching.",
+    "price": 89,
+    "stock": 18,
+    "category": "fashion",
+    "subCategory": "mens",
+    "brand": "ThreadCraft",
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&auto=format&fit=crop"
+    ],
+    "variants": ["S", "M", "L", "XL"],
+    "featured": true
+  },
+  {
+    "name": "Stride Knit Running Sneakers",
+    "description": "Lightweight breathable knit sneakers with responsive foam cushioning built for daily runs and city walks.",
+    "price": 115,
+    "stock": 22,
+    "category": "fashion",
+    "subCategory": "footwear",
+    "brand": "StrideCo",
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&auto=format&fit=crop"
+    ],
+    "variants": ["US 8", "US 9", "US 10", "US 11"],
+    "featured": false
+  },
+  {
+    "name": "Minimalist Leather Tote Bag",
+    "description": "Full-grain pebble leather tote with padded 15-inch laptop sleeve and interior zip pocket.",
+    "price": 145,
+    "stock": 4,
+    "category": "fashion",
+    "subCategory": "womens",
+    "brand": "ThreadCraft",
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&auto=format&fit=crop"
+    ],
+    "variants": ["Cognac", "Black"],
+    "featured": false
+  },
+  {
+    "name": "Barista Pro Pour-Over Kettle",
+    "description": "Precision gooseneck electric kettle with variable temperature control and stainless steel body.",
+    "price": 79,
+    "stock": 35,
+    "category": "home",
+    "subCategory": "kitchen",
+    "brand": "HearthHome",
+    "images": [
+      "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=800&auto=format&fit=crop"
+    ],
+    "variants": ["Matte Black", "Brushed Steel"],
+    "featured": false
+  },
+  {
+    "name": "Nordic Warm Desk Lamp",
+    "description": "Dimmable LED architectural desk lamp with warm-to-cool color temperature presets and aluminum arm.",
+    "price": 65,
+    "stock": 3,
+    "category": "home",
+    "subCategory": "lighting",
+    "brand": "HearthHome",
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&auto=format&fit=crop"
+    ],
+    "variants": ["Charcoal", "Sand"],
+    "featured": false
+  },
+  {
+    "name": "Acoustic Mini Bluetooth Speaker",
+    "description": "Compact IP67 waterproof portable speaker delivering 360-degree stereo sound for indoor and outdoor use.",
+    "price": 59,
+    "stock": 50,
+    "category": "electronics",
+    "subCategory": "audio",
+    "brand": "SoundCore",
+    "images": [
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=800&auto=format&fit=crop"
+    ],
+    "variants": ["Slate Blue", "Charcoal"],
+    "featured": false
+  }
+]
